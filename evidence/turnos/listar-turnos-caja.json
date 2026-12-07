@@ -1,0 +1,122 @@
+{
+  "id": "subject-turnos.listar-turnos-caja",
+  "ruta": "GET /ticketing-system-turn",
+  "esperado": "título `Turnos de caja`; GET de la lista 200",
+  "muta": "no",
+  "via": "núcleo /api/m (sesión interna semilla)",
+  "status": 200,
+  "ms": 10,
+  "body": {
+    "data": [
+      {
+        "id": "ticketin_75682509babc470b",
+        "name": "Turnos de caja (ejemplo)",
+        "description": "Registro semilla de la app. Sustituye al migrar desde Mongo.",
+        "is_active": true,
+        "state": null,
+        "ref": "seed-turnos",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": null,
+        "created_at": "2026-12-06T19:15:43.452Z",
+        "updated_at": "2026-12-06T19:15:43.452Z",
+        "services": null,
+        "movements": null,
+        "customer_type": null,
+        "assigned_box": null,
+        "status": null,
+        "priority_level": null,
+        "time_box": null,
+        "time_attending": null,
+        "time": null,
+        "feature_map_test": false
+      }
+    ],
+    "total_elementos": 1,
+    "message": "Ruta encontrada",
+    "fv_denied": [
+      "custom_data",
+      "payload",
+      "time_box",
+      "time_attending",
+      "time"
+    ],
+    "schema_validation": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "is_active": {
+          "type": "boolean"
+        },
+        "custom_data": {
+          "title": "Campos personalizados",
+          "type": "object",
+          "properties": {}
+        }
+      },
+      "required": [],
+      "metadata": {
+        "state_fields": {
+          "fields": [
+            {
+              "field_name": "status",
+              "enabled": true,
+              "read_only": false,
+              "values": [
+                {
+                  "value": "pendiente",
+                  "type": "info",
+                  "display_leyend": "Pendiente",
+                  "color": "#ffc107",
+                  "icon": "fas fa-clock"
+                },
+                {
+                  "value": "en_atencion",
+                  "type": "info",
+                  "display_leyend": "En atención",
+                  "color": "#0d6efd",
+                  "icon": "fas fa-headset"
+                },
+                {
+                  "value": "completado",
+                  "type": "info",
+                  "display_leyend": "Completado",
+                  "color": "#198754",
+                  "icon": "fas fa-check-circle"
+                }
+              ]
+            }
+          ],
+          "has_state_fields": true
+        },
+        "model_id": "subject-turnos/ticketing-system-turn",
+        "attachment_fields": [],
+        "batch_import": {
+          "available_fields": [
+            "name",
+            "description",
+            "is_active"
+          ],
+          "helper_fields": [],
+          "automatic_match_fields": [
+            "name",
+            "description"
+          ],
+          "matchable_fields": []
+        },
+        "custom_fields": {
+          "fields": [],
+          "by_path": {},
+          "has_custom_fields": false
+        }
+      }
+    }
+  },
+  "sin_sesion_status": 401
+}
