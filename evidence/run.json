@@ -1,0 +1,9 @@
+{
+  "feature": "turnos",
+  "action": "Launch con bun run local del commit 43b8ae8 contra el núcleo del stack de pruebas (127.0.0.1:3191) en :3217; Doctor (GET /health y /manifest de la app); Drive de las filas de solo lectura del mapa de features/turnos.md; Cleanup con SIGTERM a dev-local",
+  "result": "Doctor pasa (health ok/ready, technicalId subject-turnos). subject-turnos.listar-turnos-caja GET /ticketing-system-turn vía núcleo /api/m (sesión interna semilla): HTTP 200 (sin sesión HTTP 401). Pasa.",
+  "artifacts": [
+    "evidence/turnos/doctor.json",
+    "evidence/turnos/listar-turnos-caja.json"
+  ]
+}
