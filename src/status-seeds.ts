@@ -27,9 +27,9 @@ function seed(model_id: string, field_name: string, options: StatusOption[]): St
 
 /** Turno de caja / ticketing. */
 export const TICKETING_TURN_STATUS_OPTIONS: StatusOption[] = [
-  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "fas fa-clock" },
-  { value: "en_atencion", label: "En atención", color: "#0d6efd", icon: "fas fa-headset" },
-  { value: "completado", label: "Completado", color: "#198754", icon: "fas fa-check-circle" },
+  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "clock" },
+  { value: "en_atencion", label: "En atención", color: "#0d6efd", icon: "headset" },
+  { value: "completado", label: "Completado", color: "#198754", icon: "check-circle" },
 ];
 
 export const STATUS_OPTION_SEEDS: StatusOptionSeed[] = [
