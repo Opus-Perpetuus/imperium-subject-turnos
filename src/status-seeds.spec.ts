@@ -16,7 +16,7 @@ describe("status seeds", () => {
     expect(s.options).toHaveLength(3);
     expect(s.options.map((o) => o.value)).toEqual(TICKETING_TURN_STATUS_OPTIONS.map((o) => o.value));
     expect(
-      s.options.every((o) => /^#[0-9a-f]{6}$/.test(o.color) && /^fas fa-[a-z0-9-]+$/.test(o.icon ?? "")),
+      s.options.every((o) => /^#[0-9a-f]{6}$/.test(o.color) && /^[a-z][a-z0-9-]*$/.test(o.icon ?? "")),
     ).toBe(true);
   });
 
